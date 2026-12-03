@@ -1,14 +1,10 @@
-# Hi, I'm Mokshitha 👋
+# Hi, I'm mochiwright 🍡
 
-**Platform & Cloud Engineer · SDE-1 at [Tower Cloud](https://tower.cloud)**
+**Platform & backend engineer.** I build and run the infrastructure behind cloud platforms: Kubernetes clusters, Helm charts, VM and container image pipelines, registries, and the Go services that tie them together. I like systems that are boring to operate because they were built carefully.
 
-I work on the infrastructure that runs a cloud platform: Kubernetes clusters, Helm charts, VM and container image pipelines, container registries, and the Go services behind them. I like systems that are boring to operate because they were built carefully.
-
-- 🧱 **Day to day:** Kubernetes workloads and Helm charts, image baking and registry publishing, message queues and Postgres operations, Go microservices
+- 🧱 **Day to day:** Kubernetes workloads and Helm charts, image pipelines and registries, message queues and Postgres operations, Go microservices
 - 🔭 **Working with:** KubeVirt, Headlamp, Prometheus and Grafana, RabbitMQ, Redis, Postgres, GitHub Actions
-- 📚 **Currently going deep on:** AWS (Solutions Architect Associate), Kubernetes security (CKA → CKS), networking and Linux internals, DevSecOps pipelines
-- 🎓 B.Tech CSE, CBIT Hyderabad, Class of 2026 (CGPA 9.45/10)
-- 📍 Hyderabad, India
+- 📚 **Going deep on:** Kubernetes security (CKA → CKS), AWS, networking and Linux internals, DevSecOps pipelines
 
 ## 🛠 Stack
 
@@ -41,15 +37,13 @@ I work on the infrastructure that runs a cloud platform: Kubernetes clusters, He
 
 | Project | What it is |
 |---|---|
-| [todo-saas-django-tenants](https://github.com/mokshitha-y/todo-saas-django-tenants) | Multi-tenant SaaS with schema-per-tenant Postgres isolation, Keycloak identity, and Prefect background workflows |
-| [galleryapp-miniio](https://github.com/mokshitha-y/galleryapp-miniio) | Gallery app with per-user S3-compatible buckets on MinIO and Keycloak-backed auth |
-| [kubevirt](https://github.com/mokshitha-y/kubevirt) · [headlamp](https://github.com/mokshitha-y/headlamp) | Forks I work against for VM orchestration and cluster UI at Tower Cloud |
+| [**can-i-lose-data**](https://github.com/mochiwright/can-i-lose-data) | Finds Kubernetes credentials that can destroy data beyond recovery. Joins RBAC, identity hops, PV reclaim policies, snapshots and Velero backups, with a proof path for every finding. Go, 100% test coverage, checked against a real API server; ships as a kubectl plugin, Homebrew formula, container image and GitHub Action |
+| [todo-saas-django-tenants](https://github.com/mochiwright/todo-saas-django-tenants) | Multi-tenant SaaS with schema-per-tenant Postgres isolation, Keycloak identity, and Prefect background workflows |
+| [galleryapp-miniio](https://github.com/mochiwright/galleryapp-miniio) | Gallery app with per-user S3-compatible buckets on MinIO and Keycloak-backed auth |
 
-More platform and security projects (AWS landing zone in Terraform, Kubernetes hardening, DevSecOps pipeline) landing here over the coming months.
+## 🤝 Open source
 
-## 🌐 Find me
+- **[Headlamp](https://github.com/kubernetes-sigs/headlamp)** (Kubernetes SIG UI): fixes to how pod, PVC, PV and PodDisruptionBudget status is shown — [#7765](https://github.com/kubernetes-sigs/headlamp/pull/7765) merged, more in review
+- **[KubeVirt](https://github.com/kubevirt/kubevirt)**: a virt-handler fix for socket path comparison — [#19178](https://github.com/kubevirt/kubevirt/pull/19178) in review
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Mokshitha-Yeruva)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mokshitha.job@gmail.com)
-
-![Profile views](https://komarev.com/ghpvc/?username=mokshitha-y&style=flat&color=326ce5)
+![Profile views](https://komarev.com/ghpvc/?username=mochiwright&style=flat&color=326ce5)
